@@ -1,6 +1,6 @@
 [tools]
-"npm:prettier" = "3.9"
-"npm:markdownlint-cli2" = "0.24"
+"npm:prettier" = "3.10"
+"npm:markdownlint-cli2" = "0.25"
 
 [tasks.fmt]
 description = "Format all files"
